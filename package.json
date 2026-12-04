@@ -1,0 +1,42 @@
+{
+  "name": "ns-soans-indian-farm-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "tsx --test src/controllers/admin.controller.test.ts src/services/admin-auth.service.test.ts src/services/orders.service.test.ts src/services/customer-orders.service.test.ts src/services/customer-session.service.test.ts src/services/inventory.service.test.ts src/routes/admin-order.schemas.test.ts src/routes/customer-auth.schemas.test.ts src/routes/admin-product.schemas.test.ts src/routes/admin-customer.schemas.test.ts src/utils/admin-customers.test.ts src/middleware/error.middleware.test.ts",
+    "dev": "tsx watch --env-file=.env.local src/server.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/server.js",
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.10.1",
+    "@prisma/client": "^7.10.1",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "helmet": "^8.3.0",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "@types/pg": "^8.23.1",
+    "prisma": "^7.10.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "overrides": {
+    "effect": "3.22.4"
+  }
+}
